@@ -1,4 +1,6 @@
-La versión 0.9.4 y posteriores de GM Toolkit traen una incompatibilidad con Babele (el módulo que traduce los compendios).
+ACTUALIZACIÓN: La versión 0.9.4.2 de GM Toolkit resuelve el problema.
+
+La versión 0.9.4 y 0.9.4-1 de GM Toolkit traen una incompatibilidad con Babele (el módulo que traduce los compendios).
 
 Si tenéis el GM Toolkit instalado, notaréis que al abrir un objeto de un compendio de la categoría "Item" aparecerá en Inglés. Es un problema que el autor del módulo está investigando, mientras tanto existe una manera para poder usarlo.
 ## Cómo corregirlo
