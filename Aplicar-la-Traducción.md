@@ -1,7 +1,7 @@
 ## En un mundo nuevo.
 
 1. Poner el idioma de Foundry y de la partida en español.
-2. Activar el módulo de WFRP4e original y WFRP4e - Español (activar el módulo Babele también).
+2. Activar el módulo de WFRP4e original y WFRP4e - Español (activar el módulo Babele también (incluida su dependencia)).
 3. Al inicializar el módulo de Warhammer se aplicará directamente.
 
 ## Traducir un mundo existente.
