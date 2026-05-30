@@ -1,17 +1,29 @@
+Existe un [módulo de traducción de la propia Foundry](https://foundryvtt.com/packages/foundryvtt-es), recomiendo instalarlo también.
+
 ## En un mundo nuevo.
 
-1. Poner el idioma de Foundry y de la partida en español.
-2. Activar el módulo de WFRP4e original y WFRP4e - Español (activar el módulo Babele también (incluida su dependencia)).
-3. Al inicializar el módulo de Warhammer se aplicará directamente.
+1. Pon el idioma de Foundry y de la partida en español.
+2. Activa los módulos de WFRP4e originales y WFRP4e - Español (activa el módulo Babele también (incluida su dependencia)).
+3. Al inicializar los módulos de Warhammer se aplicarán directamente.
+<img alt="Inicialización Nuevo" src="https://github.com/user-attachments/assets/4f786231-3d6f-490a-9b6a-5a27957c3b33" />
+
 
 ## Traducir un mundo existente.
 
-Antes de empezar, **hacer una copia de seguridad del mundo**. Más vale prevenir.
-1. Poner el idioma de Foundry y de la partida en español.
-2. Activar el módulo WFRP4e - Español (activar el módulo Babele también (incluida su dependencia)).
-3. Las fichas tendrán un botón de "Traducir". Pulsar en él y en ¡Traducir!. Lo que no quede traducido hay que hacerlo manualmente.
-4. Se puede usar el actualizador de módulos incluido en el sistema de Warhammer para traducir los diarios, pero las carpetas seguirán teniendo el nombre en inglés. También se puede usar la opción de importar todas las tablas, pero las coloca todas en una misma carpeta. Si desean traducir las carpetas de los diarios y mantener la estructura de las carpetas que contienen las tablas, se deben borrar los diarios y tablas del módulo básico y también las escenas del módulo (para evitar duplicidades). No es necesario borrar ninguna carpeta creada por vosotros ni de otros módulos (**Recordad que esta traducción es sólo para el módulo básico**). Una vez borrados, inicializar el sistema de nuevo.
+Antes de empezar, **haz una copia de seguridad del mundo**. Más vale prevenir.
+1. Pon el idioma de Foundry y de la partida en español.
+2. Activa el módulo WFRP4e - Español (activar el módulo Babele también (incluida su dependencia)).
+3. Para traducir el contenido de los módulos (tablas, diarios, etc.) hay dos opciones: Actualizar dicho contenido directamente o borrarlo y reinicializar. Usa el método con el que te sientas más cómodo. Hazlo con todos los módulos a traducir.
+
+Los tres botones, de izquierda a derecha, son Inicializar, Actualizar y Eliminar contenido.
+<img alt="Inicialización" src="https://github.com/user-attachments/assets/df4d6921-4073-4581-b939-987470fdfc52" />
+
+4. Para los actores que ya están el mundo, las fichas tendrán una opción de "Traducir". Esto abrirá un menú para aplicar traducciones a los objetos. La mayoría se seleccionará automáticamente, comprueba el resto.
+Esto sólo es necesario para los actores creados o modificados dentro del mundo, para los actores de los módulos basta simplemente con importarlos de nuevo desde el compendio.
+
 
 ## Actualizar un mundo ya traducido.
 
 Al igual que en el idioma original, los cambios en objetos de los personajes ya existentes (habilidades, talentos, hechizos, etc.) no se aplican automáticamente. Hay que borrarlos de la ficha y arrastrarlos de nuevo desde el compendio.
+
+A partir de la versión 4.1.0, la mayoría de los scripts dentro de los objetos son referencias y éstas se actualizan automáticamente, por lo que los cambios se aplican directamente en todos los actores.
